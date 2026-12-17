@@ -1,0 +1,16 @@
+# Hair style questionnaire (after node reconstruction)
+# Copy this file and fill in the fields. Use "keep as reconstructed" to preserve a feature.
+# Left/right refer to the character's own sides. Do not publish filled-in private paths.
+
+Reconstructed Blender file: ./input/character-reconstructed.blend
+Hair object or node group (if needed):
+Base hairstyle (optional):
+Features to add (optional):
+Parting:
+Crown whorl:
+Fringe: [length landmark] / [flow direction] / [tip direction]
+Back: [length landmark] / [flow direction] / [tip direction]
+Left side: [length landmark] / [flow direction] / [tip direction]
+Right side: [length landmark] / [flow direction] / [tip direction]
+Wave: [strength] / [scale] / [where it starts]
+Color: [root] / [tip] / [transition start, % along each strand from root]
