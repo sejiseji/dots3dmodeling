@@ -2,6 +2,20 @@
 
 [日本語](#日本語) · [English](#english)
 
+## 解説図 / Illustrated workflow
+
+Blenderで髪型を再構築・改修し、Leanで測定結果を検査する流れです。
+The diagram shows how Blender reconstructs and edits the hair and where Lean checks the resulting measurements. The illustrations are in Japanese; the text guide below is bilingual.
+
+[![髪型改修の全体図 / Hair editing workflow: reconstruction, three editing paths, and validation](docs/images/Hair-Workflow-JA.png)](docs/images/Hair-Workflow-JA.png)
+
+<details>
+<summary>ソース対応図を見る / Show the source map</summary>
+
+[![ソース対応図 / Source map: Blender authoring, Lean validators, and editable mesh checks](docs/images/Hair-Source-Map-JA.png)](docs/images/Hair-Source-Map-JA.png)
+
+</details>
+
 ## 日本語
 
 髪を短くしたとき、毛先と一緒に根元まで動いていないか。長くしたとき、襟や肩に新しい食い込みができていないか。制作前後に採取した **JSON の測定記録**を Lean 4 で検査します。どちらを使うかは、完成した髪の長さではなく、加えた変更で選んでください。
